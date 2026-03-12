@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelompok 01 — Revolusi Industri 4.0</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════ NAV ═══════ -->
+<nav>
+  <div class="nav-logo">🛡️ Kelompok 01</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#dampak">Dampak AI</a></li>
+    <li><a href="#kerja">Cara Kerja</a></li>
+    <li><a href="#ancaman">Ancaman</a></li>
+    <li><a href="#tips">Lindungi Diri</a></li>
+    <li><a href="#quiz">Kuis</a></li>
+  </ul>
+  <div class="mode-toggle">
+    <button class="mode-btn active" id="btnIG" onclick="setMode('ig')">📊 Infografis</button>
+    <button class="mode-btn" id="btnWS" onclick="setMode('ws')">🌐 Website</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+   INFOGRAPHIC VIEW
+═══════════════════════════════════════ -->
+<div id="view-infografis">
+<div class="infographic">
+
+  <!-- HEADER -->
+  <div class="ig-header">
+    <div class="ig-header-inner">
+      <div>
+        <div class="ig-badge">📚 PjBL · Kelas XII SMK · Sejarah &amp; SIJA</div>
+        <div class="ig-title">Revolusi Industri <span>4.0</span><br>Apa Dampaknya Buat Kita?</div>
+        <div class="ig-desc">Mulai dari kecerdasan buatan (AI) hingga kejahatan di internet — semua perlu kamu pahami sejak sekarang!</div>
+      </div>
+      <div class="ig-pill">
+        <div class="pnum">4.0</div>
+        <div class="plbl">Revolusi<br>Industri</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="ig-stats">
+    <div class="ig-stat"><div class="sn">85 Juta</div><div class="sl">Pekerjaan yang akan digantikan mesin pada 2025</div></div>
+    <div class="ig-stat"><div class="sn">97 Juta</div><div class="sl">Pekerjaan baru di bidang digital yang muncul</div></div>
+    <div class="ig-stat"><div class="sn">$10 T</div><div class="sl">Kerugian akibat kejahatan siber per tahun</div></div>
+    <div class="ig-stat"><div class="sn">95%</div><div class="sl">Kasus peretasan terjadi karena kesalahan manusia</div></div>
+  </div>
+
+  <div class="ig-body">
+
+    <!-- DAMPAK AI -->
+    <div>
+      <div class="ig-sec-head">
+        <div class="ig-sec-icon" style="background:#ede9fe;">🤖</div>
+        <div class="ig-sec-title">Dampak Kecerdasan Buatan (AI) &amp; Komputasi Awan (Cloud)</div>
+        <div class="ig-sec-line"></div>
+      </div>
+      <div class="ig-dampak">
+        <div class="ig-card g"><span class="ico">⚡</span><div class="ctag">✅ Dampak Baik</div><h4>Pekerjaan Makin Cepat</h4><p>AI otomasi tugas berulang. Produktivitas perusahaan naik hingga 40%!</p></div>
+        <div class="ig-card g"><span class="ico">☁️</span><div class="ctag">✅ Dampak Baik</div><h4>Hemat Biaya dengan Cloud</h4><p>Hemat biaya IT hingga 60%. Data bisa diakses dari mana saja, kapan saja.</p></div>
+        <div class="ig-card g"><span class="ico">🌐</span><div class="ctag">✅ Dampak Baik</div><h4>Semuanya Terhubung (IoT)</h4><p>8+ miliar perangkat saling terhubung. Rumah pintar &amp; kota pintar jadi nyata!</p></div>
+        <div class="ig-card r"><span class="ico">😟</span><div class="ctag">⚠️ Dampak Buruk</div><h4>Ancaman Kehilangan Pekerjaan</h4><p>85 juta pekerjaan terancam digantikan mesin pada 2025.</p></div>
+        <div class="ig-card r"><span class="ico">🔓</span><div class="ctag">⚠️ Dampak Buruk</div><h4>Data Pribadi Rawan Bocor</h4><p>Data di cloud bisa dicuri peretas dan merugikan jutaan orang.</p></div>
+        <div class="ig-card b"><span class="ico">🚀</span><div class="ctag">💡 Peluang</div><h4>Profesi Baru Bermunculan</h4><p>97 juta pekerjaan baru! Coding &amp; keamanan internet sangat dicari.</p></div>
+      </div>
+    </div>
+
+    <!-- KERJA DIGITAL -->
+    <div>
+      <div class="ig-sec-head">
+        <div class="ig-sec-icon" style="background:#ecfdf5;">💼</div>
+        <div class="ig-sec-title">Bagaimana Cara Kerja Kita Berubah?</div>
+        <div class="ig-sec-line"></div>
+      </div>
+      <div class="ig-tl">
+        <div class="ig-tl-step"><div class="ig-tl-dot"></div><div class="ig-tl-era">Dulu</div><div class="ig-tl-title">🏢 Kantor Fisik</div><div class="ig-tl-desc">Karyawan wajib hadir. Jam kerja kaku 9–5. Komunikasi via telepon.</div></div>
+        <div class="ig-tl-step"><div class="ig-tl-dot"></div><div class="ig-tl-era">2020 — Pandemi</div><div class="ig-tl-title">🏠 Kerja dari Rumah</div><div class="ig-tl-desc">65% perusahaan global beralih WFH. Zoom &amp; Meet jadi alat kerja utama.</div></div>
+        <div class="ig-tl-step"><div class="ig-tl-dot"></div><div class="ig-tl-era">Sekarang</div><div class="ig-tl-title">⚡ Kerja Fleksibel</div><div class="ig-tl-desc">Hybrid work dan freelancer digital makin populer. Kerja dari mana saja!</div></div>
+        <div class="ig-tl-step"><div class="ig-tl-dot"></div><div class="ig-tl-era">2030+</div><div class="ig-tl-title">🌌 Kantor Virtual</div><div class="ig-tl-desc">Rapat di metaverse. AI jadi asisten kerja pribadi. Batas dunia makin kabur.</div></div>
+      </div>
+    </div>
+
+    <!-- ANCAMAN -->
+    <div>
+      <div class="ig-sec-head">
+        <div class="ig-sec-icon" style="background:#fff1f2;">🛡️</div>
+        <div class="ig-sec-title">6 Ancaman Kejahatan Internet yang Wajib Kamu Tahu</div>
+        <div class="ig-sec-line"></div>
+      </div>
+      <div class="ig-threats">
+        <div class="ig-threat"><div class="te">🎣</div><div><h4>Phishing <span class="lv lh">Paling Umum</span></h4><p>Email/pesan palsu menyamar jadi bank atau marketplace untuk mencuri kata sandi dan data kartu kreditmu.</p></div></div>
+        <div class="ig-threat"><div class="te">🔒</div><div><h4>Ransomware <span class="lv lh">Sangat Berbahaya</span></h4><p>Virus yang mengunci semua file di komputer, lalu minta uang tebusan agar bisa dibuka kembali.</p></div></div>
+        <div class="ig-threat"><div class="te">💥</div><div><h4>Serangan DDoS <span class="lv lm">Berbahaya</span></h4><p>Website diserang jutaan kunjungan sekaligus sampai lumpuh. Sering menyerang bank dan toko online.</p></div></div>
+        <div class="ig-threat"><div class="te">🎭</div><div><h4>Penipuan Psikologi <span class="lv lm">Waspada</span></h4><p>Manipulasi psikologi agar korban mau bocorkan informasi rahasia. Tidak butuh keahlian teknis.</p></div></div>
+        <div class="ig-threat"><div class="te">👁️</div><div><h4>Penyadapan WiFi <span class="lv lh">Sangat Umum</span></h4><p>Di WiFi kafe atau mall, penjahat bisa menyadap semua yang kamu kirim tanpa kamu sadari.</p></div></div>
+        <div class="ig-threat"><div class="te">🪪</div><div><h4>Pencurian Identitas <span class="lv lh">Serius</span></h4><p>Data pribadimu dipakai buat rekening palsu atau penipuan atas namamu tanpa sepengetahuanmu.</p></div></div>
+      </div>
+    </div>
+
+    <!-- TIPS -->
+    <div>
+      <div class="ig-sec-head">
+        <div class="ig-sec-icon" style="background:#eff6ff;">✅</div>
+        <div class="ig-sec-title">6 Cara Mudah Melindungi Diri di Internet</div>
+        <div class="ig-sec-line"></div>
+      </div>
+      <div class="ig-tips">
+        <div class="ig-tip"><div class="tnum">Tips 01</div><span class="tico">🔑</span><h4>Buat Kata Sandi Kuat</h4><p>Gabungkan huruf besar, kecil, angka &amp; simbol. Aktifkan verifikasi 2 langkah (2FA).</p></div>
+        <div class="ig-tip"><div class="tnum">Tips 02</div><span class="tico">🔄</span><h4>Rutin Perbarui Aplikasi</h4><p>Pembaruan menutup celah keamanan. Aktifkan pembaruan otomatis agar selalu aman.</p></div>
+        <div class="ig-tip"><div class="tnum">Tips 03</div><span class="tico">📶</span><h4>Hati-hati WiFi Gratis</h4><p>Jangan login rekening di WiFi publik. Gunakan VPN agar koneksimu terenkripsi.</p></div>
+        <div class="ig-tip"><div class="tnum">Tips 04</div><span class="tico">💾</span><h4>Selalu Backup Data</h4><p>Simpan 3 salinan di 2 tempat berbeda, 1 di cloud. Data tetap aman walau kena virus!</p></div>
+        <div class="ig-tip"><div class="tnum">Tips 05</div><span class="tico">🔍</span><h4>Cek Dulu Sebelum Klik</h4><p>Periksa pengirim sebelum klik link. Kalau ragu, ketik langsung di browser.</p></div>
+        <div class="ig-tip"><div class="tnum">Tips 06</div><span class="tico">🛡️</span><h4>Jaga Privasi Online</h4><p>Batasi info pribadi di medsos. Atur privasi akun berkala &amp; hapus akun tak terpakai.</p></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="ig-footer">
+    <div class="fl">Proyek Berbasis Produk (PjBL) · Kelas XII SMK<br>Sejarah Terintegrasi Sistem Informasi &amp; Jaringan</div>
+    <div class="flogo">🛡️ Kelompok 01</div>
+  </div>
+
+</div><!-- .infographic -->
+</div><!-- #view-infografis -->
+
+
+<!-- ═══════════════════════════════════════
+   WEBSITE VIEW
+═══════════════════════════════════════ -->
+<div id="view-website">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="hero-badge"><div class="dot"></div> Kelas XII SMK — PjBL Sejarah &amp; SIJA</div>
+    <h1>Internet Makin Canggih,<br><span class="gr">Kamu Harus Makin Siap! 🚀</span></h1>
+    <p class="hero-desc">Revolusi Industri 4.0 mengubah segalanya — cara kerja, cara belajar, bahkan cara orang berbuat jahat. Yuk, pelajari dampaknya dan cara melindungi diri!</p>
+    <div class="cta-row">
+      <a href="#dampak" class="btn btn-p">Mulai Belajar →</a>
+      <a href="#quiz" class="btn btn-o">Uji Pengetahuanmu 🎯</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><div class="icon" style="background:#ede9fe;">🤖</div><div class="txt"><strong style="color:#4f46e5">85 Juta</strong>pekerjaan terancam mesin</div></div>
+      <div class="hs"><div class="icon" style="background:#ecfdf5;">💼</div><div class="txt"><strong style="color:#10b981">97 Juta</strong>pekerjaan baru muncul</div></div>
+      <div class="hs"><div class="icon" style="background:#fff1f2;">🛡️</div><div class="txt"><strong style="color:#ef4444">95%</strong>kasus karena human error</div></div>
+    </div>
+  </div>
+
+  <!-- DAMPAK AI -->
+  <div class="sec-full sec-white" id="dampak">
+    <div class="inner">
+      <div class="slabel">🤖 Modul 01</div>
+      <h2 class="stitle">Apa Sih Dampak AI dan Cloud?</h2>
+      <p class="sdesc">Kecerdasan buatan (AI) dan penyimpanan cloud membuat hidup lebih mudah — tapi juga membawa risiko baru yang perlu kamu pahami.</p>
+      <div class="dampak-grid">
+        <div class="dc g reveal"><span class="em">⚡</span><div class="tag">✅ Dampak Baik</div><h3>Pekerjaan Jadi Lebih Cepat</h3><p>AI bisa mengerjakan tugas membosankan secara otomatis. Hasilnya? Produktivitas perusahaan naik hingga 40% dan karyawan bisa fokus hal yang lebih kreatif.</p></div>
+        <div class="dc g reveal"><span class="em">☁️</span><div class="tag">✅ Dampak Baik</div><h3>Hemat Biaya dengan Cloud</h3><p>Tidak perlu beli server mahal. Simpan semua data di internet (cloud) bisa menghemat biaya IT perusahaan hingga 60%, dan bisa diakses dari mana saja!</p></div>
+        <div class="dc g reveal"><span class="em">🌐</span><div class="tag">✅ Dampak Baik</div><h3>Semuanya Bisa Terhubung</h3><p>Lebih dari 8 miliar perangkat terhubung lewat internet. Inilah yang disebut IoT — dari kulkas pintar hingga kota pintar semuanya nyata.</p></div>
+        <div class="dc r reveal"><span class="em">😟</span><div class="tag">⚠️ Dampak Buruk</div><h3>Ancaman Kehilangan Pekerjaan</h3><p>85 juta pekerjaan diperkirakan akan digantikan mesin pada 2025. Pekerjaan di pabrik dan administrasi adalah yang paling rentan terdampak.</p></div>
+        <div class="dc r reveal"><span class="em">🔓</span><div class="tag">⚠️ Dampak Buruk</div><h3>Data Pribadi Rawan Bocor</h3><p>Data yang disimpan di cloud bisa dicuri peretas. Kasus kebocoran data besar pernah merugikan jutaan orang di seluruh dunia.</p></div>
+        <div class="dc b reveal"><span class="em">🚀</span><div class="tag">💡 Peluang Baru</div><h3>Profesi-Profesi Baru Muncul</h3><p>Ada 97 juta pekerjaan baru yang butuh keahlian digital. Coding, analisis data, dan keamanan internet adalah skill paling dicari saat ini!</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KERJA DIGITAL -->
+  <div class="sec-full sec-alt" id="kerja">
+    <div class="inner">
+      <div class="slabel">💼 Modul 02</div>
+      <h2 class="stitle">Bagaimana Cara Kerja Berubah?</h2>
+      <p class="sdesc">Dari kantor fisik 9-to-5 hingga kerja dari mana saja — perjalanan transformasi dunia kerja berlangsung sangat cepat.</p>
+      <div class="work-row">
+        <div class="wtl">
+          <div class="wtl-item reveal"><div class="wtl-era">Sebelum Tahun 2000</div><div class="wtl-title">🏢 Kantor Konvensional</div><div class="wtl-desc">Semua karyawan wajib datang ke kantor. Jam kerja kaku pukul 9 pagi–5 sore. Komunikasi lewat telepon dan fax.</div></div>
+          <div class="wtl-item reveal"><div class="wtl-era">2020 — Pandemi COVID-19</div><div class="wtl-title">🏠 Kerja dari Rumah (WFH)</div><div class="wtl-desc">65% perusahaan global terpaksa beralih ke kerja jarak jauh. Zoom, Teams, dan Google Meet jadi alat kerja sehari-hari.</div></div>
+          <div class="wtl-item reveal"><div class="wtl-era">Sekarang (Era 4.0)</div><div class="wtl-title">⚡ Kerja Fleksibel &amp; Freelance</div><div class="wtl-desc">Model hybrid (sebagian di kantor, sebagian dari rumah) jadi standar baru. Freelancer digital makin populer dan dihargai.</div></div>
+          <div class="wtl-item reveal"><div class="wtl-era">2030 dan Seterusnya</div><div class="wtl-title">🌌 Kantor Virtual &amp; AI</div><div class="wtl-desc">Rapat di dunia virtual (metaverse), AI sebagai asisten kerja pribadi. Batas antara dunia nyata dan digital semakin kabur.</div></div>
+        </div>
+        <div class="work-r">
+          <div class="wcard reveal">
+            <h4>📊 Tools Digital yang Paling Banyak Dipakai</h4>
+            <div class="bar-row"><span>Video Call (Zoom/Meet)</span><div class="bar-track"><div class="bar-fill" style="width:0%;background:linear-gradient(90deg,#4f46e5,#818cf8)" data-w="92%"></div></div></div>
+            <div class="bar-row"><span>Cloud Storage (Drive)</span><div class="bar-track"><div class="bar-fill" style="width:0%;background:linear-gradient(90deg,#06b6d4,#67e8f9)" data-w="85%"></div></div></div>
+            <div class="bar-row"><span>Chat Kerja (Slack/Teams)</span><div class="bar-track"><div class="bar-fill" style="width:0%;background:linear-gradient(90deg,#10b981,#6ee7b7)" data-w="78%"></div></div></div>
+            <div class="bar-row" style="margin-bottom:0"><span>Asisten AI</span><div class="bar-track"><div class="bar-fill" style="width:0%;background:linear-gradient(90deg,#f59e0b,#fde68a)" data-w="60%"></div></div></div>
+          </div>
+          <div class="warn-card reveal">
+            <h4>⚠️ Tantangan yang Perlu Diwaspadai</h4>
+            <div class="warn-item">Keamanan data saat pakai WiFi publik di kafe atau mall</div>
+            <div class="warn-item">Penipuan lewat email atau pesan kantor yang terlihat resmi</div>
+            <div class="warn-item">Privasi vs pengawasan digital oleh perusahaan</div>
+            <div class="warn-item">Kelelahan mental karena terhubung ke internet 24 jam nonstop</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANCAMAN -->
+  <div class="sec-full sec-white" id="ancaman">
+    <div class="inner">
+      <div class="slabel">🛡️ Modul 03</div>
+      <h2 class="stitle">Kejahatan Internet yang Harus Kamu Waspadai</h2>
+      <p class="sdesc">Semakin digital kehidupan kita, semakin licik cara kejahatan di dunia maya. Kenali 6 ancaman paling umum ini agar kamu tidak jadi korban!</p>
+      <div class="threat-grid">
+        <div class="tc reveal"><span class="em">🎣</span><div class="tc-head"><h3>Phishing (Penipuan Link)</h3><span class="tc-lv lv-t">Paling Umum</span></div><p>Penipu kirim email atau pesan yang kelihatan resmi dari bank, marketplace, atau instansi pemerintah, tujuannya mencuri kata sandi dan data kartu kredit kamu.</p></div>
+        <div class="tc reveal"><span class="em">🔒</span><div class="tc-head"><h3>Ransomware (Sandera File)</h3><span class="tc-lv lv-t">Sangat Berbahaya</span></div><p>Virus yang masuk dan mengunci semua file di komputermu. Pelaku minta uang tebusan agar file bisa dibuka kembali. Sering menyerang rumah sakit dan perusahaan besar.</p></div>
+        <div class="tc reveal"><span class="em">💥</span><div class="tc-head"><h3>Serangan DDoS</h3><span class="tc-lv lv-s">Berbahaya</span></div><p>Website atau aplikasi diserang dengan jutaan kunjungan sekaligus sampai tidak bisa diakses siapapun. Sering menyerang layanan bank dan toko online besar.</p></div>
+        <div class="tc reveal"><span class="em">🎭</span><div class="tc-head"><h3>Penipuan Psikologi</h3><span class="tc-lv lv-s">Waspada</span></div><p>Penipu memanipulasi secara psikologi agar kamu mau memberikan informasi rahasia. Tidak butuh keahlian teknis, hanya memanfaatkan rasa percaya dan kepanikanmu.</p></div>
+        <div class="tc reveal"><span class="em">👁️</span><div class="tc-head"><h3>Penyadapan WiFi Publik</h3><span class="tc-lv lv-t">Sangat Umum</span></div><p>Saat kamu pakai WiFi gratis di kafe atau mall, peretas bisa menyadap semua data yang kamu kirim — termasuk kata sandi dan nomor rekening bank!</p></div>
+        <div class="tc reveal"><span class="em">🪪</span><div class="tc-head"><h3>Pencurian Identitas</h3><span class="tc-lv lv-t">Serius</span></div><p>Data pribadimu (NIK, nama, foto) digunakan untuk membuat akun palsu, mengajukan pinjaman online, atau melakukan penipuan atas namamu tanpa sepengetahuanmu.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TIPS -->
+  <div class="sec-full sec-tips" id="tips">
+    <div class="inner">
+      <div class="slabel">✅ Modul 04</div>
+      <h2 class="stitle">6 Cara Mudah Agar Aman di Internet</h2>
+      <p class="sdesc">Kamu tidak perlu jadi ahli IT untuk aman di internet. Cukup lakukan 6 kebiasaan sederhana ini mulai dari sekarang!</p>
+      <div class="tips-grid">
+        <div class="tip reveal"><div class="tnum">Tips 01</div><span class="em">🔑</span><h3>Buat Kata Sandi yang Kuat</h3><p>Gunakan kombinasi huruf besar, kecil, angka, dan simbol. Jangan pakai tanggal lahir! Aktifkan verifikasi 2 langkah (2FA) di email dan media sosial.</p></div>
+        <div class="tip reveal"><div class="tnum">Tips 02</div><span class="em">🔄</span><h3>Rutin Perbarui Aplikasi</h3><p>Pembaruan aplikasi menutup "lubang keamanan" yang bisa dimanfaatkan peretas. Aktifkan pembaruan otomatis agar selalu terlindungi!</p></div>
+        <div class="tip reveal"><div class="tnum">Tips 03</div><span class="em">📶</span><h3>Hati-Hati dengan WiFi Gratis</h3><p>Jangan login ke rekening bank atau email pribadi saat pakai WiFi kafe atau mall. Gunakan VPN (lorong aman di internet) agar koneksimu terenkripsi.</p></div>
+        <div class="tip reveal"><div class="tnum">Tips 04</div><span class="em">💾</span><h3>Selalu Simpan Cadangan Data</h3><p>Ikuti aturan 3-2-1: simpan 3 salinan data di 2 tempat berbeda, 1 di cloud. Kalau terkena virus atau laptop rusak, data pentingmu tetap aman!</p></div>
+        <div class="tip reveal"><div class="tnum">Tips 05</div><span class="em">🔍</span><h3>Cek Dulu Sebelum Klik Link</h3><p>Periksa siapa pengirim pesan atau email sebelum klik apapun. Kalau ada link mencurigakan, ketik langsung alamat websitenya di browser.</p></div>
+        <div class="tip reveal"><div class="tnum">Tips 06</div><span class="em">🛡️</span><h3>Jaga Informasi Pribadimu</h3><p>Batasi informasi pribadi yang kamu posting di media sosial. Atur pengaturan privasi akun secara berkala dan hapus akun lama yang sudah tidak dipakai.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="sec-full sec-quiz" id="quiz">
+    <div class="inner">
+      <div class="slabel">🎯 Kuis Interaktif</div>
+      <h2 class="stitle">Seberapa Siap Kamu?</h2>
+      <p class="sdesc">Jawab 5 pertanyaan singkat dan lihat seberapa baik pemahamanmu tentang keamanan di internet!</p>
+      <div class="quiz-wrap">
+        <div class="quiz-box" id="quizBox">
+          <div class="qtext" id="qText"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qfb" id="qFb"></div>
+          <div class="qnav">
+            <div class="qprog" id="qProg">Soal 1 dari 5</div>
+            <button class="btn btn-p" id="qNext" style="display:none;padding:0.65rem 1.5rem;font-size:0.85rem;" onclick="nextQ()">Lanjut →</button>
+          </div>
+        </div>
+        <div class="res-box" id="resBox">
+          <div class="res-em" id="resEm">🎉</div>
+          <div class="res-title" id="resTitle">Bagus!</div>
+          <div class="res-score" id="resScore">0 / 5</div>
+          <div class="res-desc" id="resDesc"></div>
+          <button class="btn btn-p" onclick="restartQ()">Coba Lagi 🔄</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="sf-logo">🛡️ Kelompok 01</div>
+    <p>Website Edukasi Keamanan Internet Era Revolusi Industri 4.0</p>
+    <p style="margin-top:0.4rem;">Proyek Berbasis Produk (PjBL) · Kelas XII SMK · Sejarah Terintegrasi Sistem Informasi &amp; Jaringan</p>
+  </footer>
+
+</div><!-- #view-website -->
+
+<script src="script.js"></script>
+</body>
+</html>
